@@ -3,7 +3,7 @@ from sqlalchemy.orm import sessionmaker, Session
 from models import Base
 
 # Setup database engine
-ENGINE = create_engine("sqlite:////data/api.db")
+ENGINE = create_engine("sqlite:///api.db")
 
 # Create all tables
 Base.metadata.create_all(ENGINE)
